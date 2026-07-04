@@ -7,7 +7,7 @@
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/Ankit-Sharma1011/car-showcase/commits/main "Maintenance")
 [![GitHub branches](https://badgen.net/github/branches/Ankit-Sharma1011/car-showcase)](https://github.com/Ankit-Sharma1011/car-showcase/branches "GitHub branches")
 [![Github commits](https://badgen.net/github/commits/Ankit-Sharma1011/car-showcase/main)](https://github.com/Ankit-Sharma1011/car-showcase/commits "Github commits")
-[![Vercel status](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://carhb.vercel.app/ "Vercel status")
+[![Netlify Status](https://api.netlify.com/api/v1/badges/4b406197-21d8-4e96-9fdd-52c782540f0e/deploy-status)](https://car-showcases.netlify.app/ "Netlify Status")
 [![GitHub issues](https://img.shields.io/github/issues/Ankit-Sharma1011/car-showcase)](https://github.com/Ankit-Sharma1011/car-showcase/issues "GitHub issues")
 [![GitHub pull requests](https://img.shields.io/github/issues-pr/Ankit-Sharma1011/car-showcase)](https://github.com/Ankit-Sharma1011/car-showcase/pulls "GitHub pull requests")
 
